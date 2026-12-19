@@ -1,6 +1,6 @@
 #!/bin/sh
 
-VERSION=0.2
+VERSION=0.2.1
 LC_ALL=C
 export LC_ALL
 

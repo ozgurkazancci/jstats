@@ -22,7 +22,7 @@ Run as root on the jail host. Run `./jstats.sh --help` for usage information. Us
 [root@ozgur:~]# jstats
 
 ========================================
- jstats 0.2 by Özgür Konstantin Kazanççı
+ jstats 0.2.1 by Özgür Konstantin Kazanççı
   https://ozgurkazancci.com
 ========================================
 
@@ -85,6 +85,10 @@ Run `sh tests/test-jstats.sh` for the regression tests. These tests use controll
 
 **Change Logs:**
 
+**19/12/2026 - v0.2.1**
+
+- Published jstats under the BSD 2-Clause License.
+
 **10/09/2026 - v0.2**:
 
 - Switched to numeric jail IDs to support spaces and special characters in names.
@@ -106,3 +110,6 @@ Run `sh tests/test-jstats.sh` for the regression tests. These tests use controll
 
 - This is the first release and may contain bugs.
 - Please report them to me.
+
+## License
+ is distributed under the [BSD 2-Clause License](LICENSE).

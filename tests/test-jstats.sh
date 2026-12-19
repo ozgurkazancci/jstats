@@ -88,7 +88,7 @@ run_case() {
 }
 run_case normal
 check 'normal exit' test "$rc" -eq 0
-check 'version 0.2' contains 'jstats 0.2'
+check 'version 0.2.1' contains 'jstats 0.2.1'
 check 'literal special name' contains "web test'%Z: 4.7%"
 check 'raw RSS memory total excludes host' contains 'Total RAM usage: 5.5%'
 check 'CPU total from the same snapshot' contains 'Total CPU usage: 4.6%'
